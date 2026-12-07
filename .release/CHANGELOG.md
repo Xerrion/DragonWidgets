@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.2 (2026-12-07)
+
+<!-- Release notes generated using configuration in .github/release.yml at master -->
+
+## What's Changed
+### ⚙️ Other Changes
+* ci(toc): enable shared Retail and TBC interface updates by @Xerrion in https://github.com/Xerrion/DragonWidgets/pull/26
+* ci: move PR labeler off pull_request_target by @Xerrion in https://github.com/Xerrion/DragonWidgets/pull/28
+
+
+**Full Changelog**: https://github.com/Xerrion/DragonWidgets/compare/0.4.1...0.4.2
+
 ## 0.4.1 (2026-11-18)
 
 <!-- Release notes generated using configuration in .github/release.yml at master -->
