@@ -1,5 +1,5 @@
-## Interface: 110207, 120001, 120000
-## Interface-BCC: 20505
+## Interface: 120107, 120001, 120000
+## Interface-BCC: 20506
 ## Interface-Cata: 40402
 ## Interface-Mists: 50503
 ## Title: DragonWidgets
