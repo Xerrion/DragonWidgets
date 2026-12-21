@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.3 (2026-12-16)
+
+<!-- Release notes generated using configuration in .github/release.yml at master -->
+
+## What's Changed
+### 🐛 Bug Fixes
+* fix(toc): update WoW Interface versions by @github-actions[bot] in https://github.com/Xerrion/DragonWidgets/pull/29
+
+
+**Full Changelog**: https://github.com/Xerrion/DragonWidgets/compare/0.4.2...0.4.3
+
 ## 0.4.2 (2026-12-07)
 
 <!-- Release notes generated using configuration in .github/release.yml at master -->
